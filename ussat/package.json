@@ -1,0 +1,23 @@
+{
+  "name": "ussat",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "npx tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/style.css --watch",
+    "build": "npx tailwindcss -i ./assets/css/tailwind.css -o ./assets/css/style.css --minify",
+    "copy-github": "xcopy ..\\ussat D:\\www\\wordpress-products\\ussat /E /Y /I /EXCLUDE:exclude.txt"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "tailwindcss": "^4.1.12"
+  },
+  "description": "",
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "@tailwindplus/elements": "^1.0.12",
+    "flowbite": "^3.1.2"
+  }
+}

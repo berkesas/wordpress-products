@@ -1,0 +1,146 @@
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+@import "tailwindcss";
+@import "flowbite/src/themes/default";
+@import "flowbite";
+@import "./theme.css";
+
+@layer base {
+  h1 {
+    @apply text-5xl font-extrabold dark:text-white mb-3;
+  }
+  h2 {
+    @apply text-4xl font-bold dark:text-white mb-3;
+  }
+  h3 {
+    @apply text-3xl font-bold dark:text-white mb-3;
+  }
+
+  h4 {
+    @apply text-2xl font-bold dark:text-white mb-3;
+  }
+
+  h5 {
+    @apply text-xl font-bold dark:text-white mb-3;
+  }
+
+  h6 {
+    @apply text-lg font-bold dark:text-white mb-3;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    color: var(--color-on-surface);
+  }
+
+  p {
+    @apply mb-3 text-on-surface dark:text-on-surface-dark;
+  }
+
+  a:hover {
+    @apply hover:text-primary;
+  }
+
+  blockquote {
+    @apply p-4 my-4 border-s-4 border-surface-300 bg-surface-50 dark:border-gray-500 dark:bg-gray-800 italic font-medium leading-relaxed text-gray-900 dark:text-white;
+  }
+
+  hr {
+    @apply h-px my-8 bg-outline border-0 dark:bg-outline;
+  }
+
+  kbd {
+    @apply px-2 py-1.5 text-xs font-semibold text-gray-800 bg-surface-100 border border-surface-200 radius-default dark:bg-gray-600 dark:text-gray-100 dark:border-surface-500;
+  }
+}
+
+@layer components {
+  .page {
+    @apply min-h-screen flex flex-col;
+  }
+
+  .page-title {
+  }
+
+  .nav {
+    @apply bg-surface-container text-on-surface-container border-gray-200 dark:bg-surface-dark dark:border-gray-700;
+  }
+
+  .nav-menu {
+    @apply flex flex-col font-medium p-4 md:p-0 mt-4 border border-gray-100 radius-default md:space-x-8 rtl:space-x-reverse md:flex-row md:mt-0 md:border-0;
+  }
+
+  .btn-menu {
+    @apply block py-2 px-3 text-on-surface radius-default hover:bg-gray-100 
+                          md:hover:bg-transparent md:border-0 md:hover:text-primary md:p-0 
+                          dark:text-white md:dark:hover:text-blue-500 dark:hover:bg-gray-700 
+                          dark:hover:text-white md:dark:hover:bg-transparent;
+  }
+
+  .btn-link {
+    @apply inline-flex items-center text-sm font-semibold text-on-surface hover:text-primary dark:text-gray-400 dark:hover:text-white;
+  }
+
+  .footer {
+    @apply bg-surface-container text-on-surface-container py-8;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center px-3 py-2 text-sm font-medium text-center bg-primary text-on-primary radius-default hover:bg-primary-600 focus:ring-4 focus:outline-none focus:ring-primary-400 dark:bg-primary-600 dark:hover:bg-primary-700 dark:focus:ring-primary-800;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center px-3 py-2 text-sm font-medium text-center bg-secondary-container text-on-secondary-container radius-default hover:bg-secondary-200  focus:ring-4 focus:outline-none focus:ring-secondary-500 dark:bg-secondary-600 dark:hover:bg-secondary-700 dark:focus:ring-secondary-800;
+  }
+
+  .btn-tertiary {
+    @apply inline-flex items-center px-3 py-2 text-sm font-medium text-center bg-tertiary text-on-tertiary radius-default hover:bg-tertiary-600 focus:ring-4 focus:outline-none focus:ring-tertiary-400 dark:bg-tertiary-600 dark:hover:bg-tertiary-700 dark:focus:ring-tertiary-800;
+  }
+
+  .btn-error {
+    @apply inline-flex items-center px-3 py-2 text-sm font-medium text-center bg-error text-on-error radius-default hover:bg-error-600 focus:ring-4 focus:outline-none focus:ring-error-400 dark:bg-error-600 dark:hover:bg-error-700 dark:focus:ring-error-800;
+  }
+
+  .card {
+    @apply flex flex-col max-w-sm bg-surface-bright text-on-surface border border-surface-200 radius-default shadow-sm dark:bg-surface-800 dark:border-surface-700;
+  }
+
+  .card-title {
+    @apply mb-2 text-2xl font-bold tracking-tight text-gray-900 dark:text-white;
+  }
+
+  .card-body {
+    @apply mb-3 flex-1 font-normal text-gray-700 dark:text-gray-400;
+  }
+
+  .card-footer {
+
+  }
+
+  .container {
+    @apply bg-surface p-4 border border-outline;
+  }
+
+  .container-dim {
+    @apply bg-surface-dim p-4 border-outline;
+  }
+
+  .container-bright {
+    @apply bg-surface-bright p-4 border-outline;
+  }
+
+  .figure {
+    @apply flex flex-col p-2 mx-auto ;
+  }
+  .figure-image {
+    @apply radius-default;
+  }
+  .figure-caption {
+    @apply p-2 mx-auto;
+  }
+}
